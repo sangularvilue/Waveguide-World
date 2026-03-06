@@ -1,0 +1,100 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+body {
+  background: #0d0d1a;
+  color: #e0e0e0;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  overflow: hidden;
+  height: 100vh;
+  touch-action: none;
+}
+
+#app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+/* ── Top bar: status + HUD info ── */
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 12px;
+  background: #16213e;
+  border-bottom: 1px solid #0f3460;
+  flex-shrink: 0;
+}
+
+.top-bar .title {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.top-bar .status {
+  font-size: 12px;
+  color: #888;
+}
+
+.top-bar .hud-info {
+  font-size: 12px;
+  font-family: monospace;
+  color: #aaa;
+}
+
+/* ── Preview area ── */
+.preview-area {
+  flex: 0 0 auto;
+  display: flex;
+  justify-content: center;
+  padding: 8px;
+  background: #111122;
+}
+
+.preview-canvas {
+  border: 1px solid #0f3460;
+  image-rendering: pixelated;
+}
+
+/* ── Controller area (fills remaining space) ── */
+.controller-area {
+  flex: 1;
+  position: relative;
+  min-height: 200px;
+}
+
+/* ── Button bar ── */
+.btn-bar {
+  display: flex;
+  gap: 6px;
+  padding: 6px 12px;
+  background: #16213e;
+  border-top: 1px solid #0f3460;
+  flex-shrink: 0;
+}
+
+.btn {
+  background: #1a1a3e;
+  border: 1px solid #0f3460;
+  color: #e0e0e0;
+  padding: 6px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  flex: 1;
+}
+
+.btn:active {
+  background: #0f3460;
+}
+
+.btn-primary {
+  background: #0f3460;
+  border-color: #4a90d9;
+}

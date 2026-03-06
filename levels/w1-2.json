@@ -1,0 +1,35 @@
+{
+  "name": "Fiber Run",
+  "world": 1,
+  "level": 2,
+  "mode": "runner",
+  "length": 3600,
+  "corridorWidth": 120,
+  "speed": 3,
+  "curves": [
+    { "z": 0, "dx": 0 },
+    { "z": 1800, "dx": 0.15 },
+    { "z": 2200, "dx": 0 }
+  ],
+  "obstacles": [
+    { "z": 300, "lane": 1, "type": "ground" },
+    { "z": 500, "lane": 0, "type": "ground" },
+    { "z": 700, "lane": 2, "type": "ground" },
+    { "z": 1000, "lane": 1, "type": "ground" },
+    { "z": 1400, "lane": 0, "type": "ground" },
+    { "z": 1600, "lane": 2, "type": "ground" },
+    { "z": 2400, "lane": 1, "type": "ground" },
+    { "z": 2600, "lane": 0, "type": "ground" },
+    { "z": 3000, "lane": 1, "type": "ground" },
+    { "z": 3200, "lane": 2, "type": "ground" }
+  ],
+  "lumens": [
+    { "z": 200, "lane": 1 },
+    { "z": 400, "lane": 2 },
+    { "z": 600, "lane": 0 },
+    { "z": 1200, "lane": 1 },
+    { "z": 2000, "lane": 1 },
+    { "z": 2500, "lane": 0 },
+    { "z": 2900, "lane": 1 }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "package_id": "com.bnm.evendev.waveguide-world",
+  "edition": "202603",
+  "name": "Waveguide World",
+  "version": "0.1.0",
+  "min_app_version": "0.1.0",
+  "tagline": "Mario-style platformer — guide Lux the photon through the display stack!",
+  "description": "A platformer game for Even G2 smart glasses with phone touchscreen controller",
+  "author": "even-dev",
+  "entrypoint": "index.html",
+  "permissions": {
+    "network": [
+      "evenhub.evenrealities.com"
+    ],
+    "fs": [
+      "./levels"
+    ]
+  }
+}
